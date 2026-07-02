@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanderlust Travels | Mobile-First Journeys</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Roboto:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <span class="logo-icon">✈️</span>
+            <span>Wanderlust</span>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#book">Book Now</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+          <button class="mobile-menu-btn">☰</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>
+          Discover the World,<br /><span class="highlight">Mobile-First</span>
+        </h1>
+        <p>
+          Architecting seamless journeys with semantic precision and 2025
+          aesthetics.
+        </p>
+        <a href="#book" class="cta-button">Start Your Journey</a>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://picsum.photos/id/1015/1200/800"
+          alt="Scenic mountain landscape"
+        />
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book" class="booking-section">
+      <div class="container">
+        <h2>Instant Price Estimator</h2>
+        <p class="subtitle">
+          Choose cities • Select vehicle • Get instant fare
+        </p>
+
+        <div class="booking-form">
+          <!-- Trip Type -->
+          <div class="form-group">
+            <label>Trip Type</label>
+            <div class="trip-type-toggle">
+              <button id="oneway" class="toggle-btn active">One Way</button>
+              <button id="roundtrip" class="toggle-btn">Round Trip</button>
+            </div>
+          </div>
+
+          <!-- From & To -->
+          <div class="form-row">
+            <div class="form-group">
+              <label>From</label>
+              <select id="from-city" class="city-select">
+                <option value="Delhi">Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Hyderabad">Hyderabad</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>To</label>
+              <select id="to-city" class="city-select">
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Hyderabad">Hyderabad</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Distance Display -->
+          <div class="form-group">
+            <label>Distance</label>
+            <div id="distance-display" class="distance-value">
+              Select cities to calculate distance
+            </div>
+          </div>
+
+          <!-- Mode Selection -->
+          <div class="form-group">
+            <label>Travel Mode</label>
+            <div class="mode-options" id="mode-options"></div>
+          </div>
+
+          <!-- Passengers -->
+          <div class="form-group">
+            <label>Passengers</label>
+            <input
+              type="number"
+              id="passengers"
+              value="1"
+              min="1"
+              max="10"
+              class="city-select"
+            />
+          </div>
+
+          <button id="calculate-btn" class="calculate-btn">
+            Calculate Fare
+          </button>
+
+          <!-- Result -->
+          <div id="price-result" class="price-result hidden">
+            <h3>Your Estimated Fare</h3>
+            <div id="fare-details"></div>
+            <div class="total-price" id="total-price"></div>
+            <button id="book-now-btn" class="book-now-btn">
+              Book This Trip
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="destinations-section">
+      <div class="container">
+        <h2>Popular Destinations</h2>
+        <div class="dest-grid" id="dest-grid"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-content">
+          <div class="vision-box">
+            <h3>Our Vision</h3>
+            <p>
+              We craft unforgettable travel experiences that blend exploration
+              with comfort. Every journey is designed with care, ensuring our
+              travelers enjoy safe, sustainable, and meaningful adventures
+              across India and beyond.
+            </p>
+          </div>
+          <div class="standards">
+            <h3>Standards We Follow</h3>
+            <ul>
+              <li>Responsible &amp; Sustainable Tourism</li>
+              <li>Transparent Pricing with No Hidden Charges</li>
+              <li>24×7 Travel Support &amp; Safety First</li>
+              <li>Curated Local Experiences &amp; Expert Guides</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <div class="logo">
+              <span class="logo-icon">✈️</span>
+              <span>Wanderlust</span>
+            </div>
+            <p>Architecting journeys since 2025.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">Book Now</a></li>
+              <li><a href="#">Destinations</a></li>
+              <li><a href="#">About Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <p>hello@wanderlust.travel</p>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Wanderlust Travels. All rights reserved. Built with ❤️
+            for the Mobile Web.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
